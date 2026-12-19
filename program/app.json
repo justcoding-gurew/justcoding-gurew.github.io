@@ -1,0 +1,10 @@
+{
+    "version": "testing",
+    "list": [
+        {
+            "name": "TestApplication",
+            "versionInfoUri": "https://justcoding-gurew.github.io/program/TestProgram/versionsInformation.json",
+            "End Support": false
+        }
+    ]
+}
