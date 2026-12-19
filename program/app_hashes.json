@@ -1,9 +1,0 @@
-{
-    "version": "testing",
-    "list": [
-        {
-            "name": "TestApplication",
-            "sha256": "ad5cf67325f1f879d916e942fe1c87f155af60fcf017de848ec68df6d2c66cb5"
-        }
-    ]
-}
